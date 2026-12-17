@@ -14,7 +14,7 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                        .allowedOrigins("http://localhost:3000") // React app URL
+                        .allowedOrigins("https://turnirandrej.vercel.app") // React app URL
                         .allowedMethods("*")
                         .allowedHeaders("*")
                         .allowCredentials(true);
